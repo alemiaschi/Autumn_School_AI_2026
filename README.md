@@ -4,3 +4,12 @@ This repository contains the slides and the materials for the "A Theoretical and
 
 * slides: the slides of the lesson.
 * notebooks: the notebooks for the practical sessions.
+
+## Slides
+
+## Hands-on Google Colabs
+
+The following links provide access to the Google Colab notebooks used during the hands-on sessions:
+
+* [Notebook: Generation Practice](https://colab.research.google.com/drive/1Jc9dLTE6C_g8Wi-wU7kXG-5YeKHsRb-o?usp=sharing)
+* [Notebook: Probing Practice](https://colab.research.google.com/drive/1hLLa37PwIXO11SIcdoyD7e9CJqrmRjF8?usp=sharing)
