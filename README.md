@@ -9,7 +9,7 @@ This repository contains the slides and the materials for the "A Theoretical and
 
 The slides for the class are available in both PDF and PowerPoint formats:
 
-* [PDF format]((https://github.com/alemiaschi/Autumn_School_AI_2026/blob/main/Introduction_to_NLMs.pdf)
+* [PDF format](https://github.com/alemiaschi/Autumn_School_AI_2026/blob/main/Introduction_to_NLMs.pdf)
 * [Power Point Format](https://github.com/alemiaschi/Autumn_School_AI_2026/blob/main/Introduction_to_NLMs.pptx)
 
 ## Hands-on Google Colabs
