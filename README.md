@@ -9,8 +9,8 @@ This repository contains the slides and the materials for the "A Theoretical and
 
 The slides for the class are available in both PDF and PowerPoint formats:
 
-* [PDF format](https://colab.research.google.com/drive/1Jc9dLTE6C_g8Wi-wU7kXG-5YeKHsRb-o?usp=sharing)
-* [Power Point Format](https://colab.research.google.com/drive/1hLLa37PwIXO11SIcdoyD7e9CJqrmRjF8?usp=sharing)
+* [PDF format]((https://github.com/alemiaschi/Autumn_School_AI_2026/blob/main/Introduction_to_NLMs.pdf)
+* [Power Point Format](https://github.com/alemiaschi/Autumn_School_AI_2026/blob/main/Introduction_to_NLMs.pptx)
 
 ## Hands-on Google Colabs
 
